@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CP++ — Offline C++ Competitive Programming Reference</title>
+<meta name="description" content="Offline C++ competitive programming reference: STL, algorithms, techniques, graphs, DP.">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%237c5cff'/%3E%3Ctext x='16' y='22' font-size='15' text-anchor='middle' fill='white' font-family='Segoe UI,Arial' font-weight='700'%3EC++%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+<header class="topbar">
+  <button class="icon-btn menu-btn" id="menuBtn" title="Toggle sidebar" aria-label="Toggle sidebar">
+    <svg viewBox="0 0 24 24" width="22" height="22"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+  </button>
+  <a class="logo" href="#/" title="Home">
+    <span class="logo-mark">C++</span><span class="logo-text">CP<b>Ref</b></span>
+  </a>
+  <div class="search-wrap" id="searchWrap">
+    <svg class="search-ico" viewBox="0 0 24 24" width="18" height="18"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    <input id="searchInput" type="search" autocomplete="off" spellcheck="false"
+      placeholder="Search: vector, lower_bound, MEX, &quot;count occurrences&quot;, &quot;smallest element greater than x&quot;…">
+    <kbd class="search-kbd">/</kbd>
+    <div class="suggest" id="suggest" role="listbox"></div>
+  </div>
+  <nav class="top-actions">
+    <a class="icon-btn" href="#/favorites" title="Favorites">
+      <svg viewBox="0 0 24 24" width="20" height="20"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+    </a>
+    <a class="icon-btn" href="#/history" title="Recently viewed">
+      <svg viewBox="0 0 24 24" width="20" height="20"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 7.5V12l3 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    </a>
+    <a class="icon-btn" href="#/all" title="All topics A–Z">
+      <svg viewBox="0 0 24 24" width="20" height="20"><path d="M4 6h16M4 12h16M4 18h10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    </a>
+  </nav>
+</header>
+
+<div class="layout">
+  <aside class="sidebar" id="sidebar">
+    <div class="side-filter">
+      <input id="sideFilter" type="text" placeholder="Filter topics…" autocomplete="off" spellcheck="false">
+    </div>
+    <nav id="sideNav"></nav>
+    <div class="side-foot">Works 100% offline · C++17 default</div>
+  </aside>
+  <div class="backdrop" id="backdrop"></div>
+  <main class="content" id="content" tabindex="-1"></main>
+  <aside class="toc" id="toc"></aside>
+</div>
+<div class="toast" id="toast"></div>
+<button class="to-top" id="toTop" title="Back to top">↑</button>
+
+<!-- Core -->
+<script src="assets/js/core.js"></script>
+<script src="assets/js/highlight.js"></script>
+<!-- Knowledge base (plain JS files so it works from file:// without a server) -->
+<script src="data/fundamentals.js"></script>
+<script src="data/containers.js"></script>
+<script src="data/containers2.js"></script>
+<script src="data/algorithms.js"></script>
+<script src="data/math.js"></script>
+<script src="data/techniques.js"></script>
+<script src="data/graphs.js"></script>
+<script src="data/dp.js"></script>
+<script src="data/reference.js"></script>
+<script src="data/synonyms.js"></script>
+<!-- Engine + UI -->
+<script src="assets/js/search.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
